@@ -1,0 +1,123 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+
+header {
+  background: #4b0082;
+  padding: 15px 40px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin-left: 20px;
+  font-weight: 400;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+.title {
+  text-align: center;
+  font-size: 40px;
+  margin-top: 30px;
+  font-weight: 600;
+  color: #333;
+}
+
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 40px;
+  padding: 20px;
+}
+
+
+.card {
+  width: 260px;
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(0,0,0,0.2);
+}
+
+
+.featured {
+  background: #4b0082;
+  color: white;
+}
+
+
+.icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: #4b0082;
+}
+
+.featured .icon {
+  color: #ffddff;
+}
+
+.price {
+  font-size: 22px;
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+.card ul li {
+  padding: 5px 0;
+  font-size: 14px;
+}
+
+button {
+  background: #4b0082;
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: black;
+}
+
+footer {
+  text-align: center;
+  background: #4b0082;
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-size: 14px;
+}
